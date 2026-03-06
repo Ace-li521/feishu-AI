@@ -1,0 +1,19 @@
+
+{
+  "rotation_start": "2026-02-26",
+  "overrides": {},
+  "groups": [
+    {
+      "name": "Group 1",
+      "members": ["Alice", "Bob", "Charlie"]
+    },
+    {
+      "name": "Group 2",
+      "members": ["David", "Eve", "Frank"]
+    }
+  ], 
+  "shifts": {
+    "morning": {"start": 10, "end": 20},
+    "evening": {"start": 20, "end": 24}
+  }
+}
